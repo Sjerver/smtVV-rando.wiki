@@ -16,7 +16,7 @@ Modifies the weight of skills by their respective potential, making it impossibl
 This also adds conditions that certain skills have to pass to be assigned to a demon such as pleromas requiring the demon to have a skill of that element or positive skill potential, or only allowing charge and concentrate if the demon has a skill of their damage type or leans towards physical or magical.
 ## Randomize Potentials
 Randomizes skill potentials for demons and guests. In the process of generating random potentials the chance for negative potentials gets smaller the more negative potentials the demon already has.
-Every demon has non neutral potential in 3 to 9 categories, which are limited to -7/+7 (-5/+5 for recovery and support).
+Every demon has non neutral potential in 3 to 9 categories, which are limited to -7/+7 (-4/+4 for recovery and support).
 ## Scale Potentials to Level
 Using a function based on potential distribution of the base game, potentials of demons are scaled to the level of the demon. 
 ## Unique Skills can show up more than once
