@@ -1,0 +1,40 @@
+### Demon Settings
+## Randomize Levels
+Shuffles the level of demons around, with the restriction of maintaining a valid set of fusions and special fusions. This also adds several fusion recipes for normally unfusable races to the fusion chart.
+As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 who aren’t guaranteed to able to be fused since they can be recruited (level 5 is ignored due to Neko Shogun not being able to be recruited. It also changes the fusion accident only demons to be available in normal fusion.
+Element demons will always be between level 15 and 25.
+Furthermore this setting also replaces the encounters on the overworld with demons of the same level, designating a replacement for each one, which can be seen in the encounterResults debug file. This also causes normally unrecruitable demons to receive a new talking tone so they can be recruited.
+## Randomize Skills
+Randomizes the skills available on demons, the Nahobino, proto-fiend essences, as well as guests. Every demon is guaranteed to have at least one active skill in their starting skill list.
+## Scale Skills to Level 
+Only works when skills are randomized. This setting reduces the skills that can be assigned to a demon to skills that can be learned around that level in the base game. Depending on the level of the demon the level range varies but is usually 3 level below and 3 level above, with slightly higher ranges for really low and high level demons.
+## Randomize Innate Skills
+Randomizes the innate skills of demons, the Nahobino, and guests. The innate pool includes several enemy only innates excluding ones without effect on player side. The innates Moirae Cutter, Moirae Spinner and Moirae Measurer, are limited to only be assigned to the demons who had them originally since they otherwise would never display their effect. Furthermore several innates are banned from being the Nahobino’s innate since they would have no effect.
+Certain innates also have to meet conditions to be able to be assigned in order to display their effects such as Biondetta not being assigned to demons of certain races and Enhancer and Gestalt innates requiring positive skill potential or a skill of their respective type in the demon’s skill set.
+## Weight Skills by Potentials
+Modifies the weight of skills by their respective potential, making it impossible for demons to receive skills with negative skill potential and more likely to obtain skills with positive skill potential. The weight is also modified by the demon’s stats making either magic or physical skills more likely.
+This also adds conditions that certain skills have to pass to be assigned to a demon such as pleromas requiring the demon to have a skill of that element or positive skill potential, or only allowing charge and concentrate if the demon has a skill of their damage type or leans towards physical or magical.
+## Randomize Potentials
+Randomizes skill potentials for demons and guests. In the process of generating random potentials the chance for negative potentials gets smaller the more negative potentials the demon already has.
+Every demon has non neutral potential in 3 to 9 categories, which are limited to -7/+7 (-5/+5 for recovery and support).
+## Scale Potentials to Level
+Using a function based on potential distribution of the base game, potentials of demons are scaled to the level of the demon. 
+## Unique Skills can show up more than once
+Allows unique skills to be assigned to more than one demon.
+## Randomize Races
+Randomizes the races of demons. In order to have more freedom in the algorithm normally unfusable races obtain several new recipes in the fusion chart.
+There will always be 4 Element demons, other races can vary in demon amount, though the distribution attempts to follow base game race distribution.
+## Randomize Alignment
+Randomizes the alignment of demons.
+## Same Level for Quest Join Demons
+This replaces all demon joins with their designated replacement when levels are randomized. Otherwise which demons join through quests would stay the same allowing to potentially obtain high level demons early, which is especially helpful with more challenging settings.
+## Randomize Stat Modifiers
+Randomizes the stat modifiers used to calculate a demon or guests stats. The average of a demon’s stat modifier is limited to the range of averages from the base game. 
+## Reduce Compendium Cost Drastically
+Reduces the compendium cost of demons to be 1/10 of what it would usually be, mainly useful to offset the costs of high level skills.
+## Restrict Lunation Flux to one demon
+Overwrites the setting “Unique Skill can show up more than once” to restrict Lunation Flux to one demon. No effect on other unique skills.
+## Include Enemy Only Skills in Skill Pool
+Adds the following enemy only skills to the skill pool used to assign random skills: Impaler’s Revenge, Moonlight Frost (Tsukuyomi), Frenzy, Galvanic Slash, Red Capote (Matador Boss), Dreadful Gleam, Purgatorium, Impetus, Inferno of God, Hailstorm of God, Lightning of God, Tornado of God, Cold Dark Matter, Hot Dark Matter, Freikugel (Lucifer), Gaea Rage (Lucifer), Magma Axis, Javelin Rain (Lucifer), Xeros Beat, Deadly Fury (Lucifer), Wild Dance, Contempt of God, Freikugel (Demi-fiend Boss), Sonic Boom, Evil Gleam, Abyssal Beckoning, Seething Mansemat, Untainted Wind, Boundless Sea
+## Include Magatsuhi Skills in Skill Pool
+Adds magatsuhi skills to the skill pool used to assign random skills. Only magatsuhi skills which do not require more than one demon to be used are added. Furthermore each demon is limited to only include 1 magatsuhi skill in their skill list.
