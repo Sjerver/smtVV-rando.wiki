@@ -1,4 +1,4 @@
-### Demon Settings
+# Demon Settings
 ## Randomize Levels
 Shuffles the level of demons around, with the restriction of maintaining a valid set of fusions and special fusions. This also adds several fusion recipes for normally unfusable races to the fusion chart.
 As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 who aren’t guaranteed to able to be fused since they can be recruited (level 5 is ignored due to Neko Shogun not being able to be recruited. It also changes the fusion accident only demons to be available in normal fusion.
