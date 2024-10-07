@@ -7,7 +7,7 @@ If "Unique Skills can show up more than once" is set, only one of the demons wit
 ## Free
 Unique skills can be freely inherited to all demons.
 
-#Boss Music
+# Boss Music
 ## Boss-based
 The music of the boss is the same as the boss would have in Vanilla even if the boss is at another check.
 ## Check-based
