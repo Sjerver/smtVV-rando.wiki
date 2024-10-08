@@ -1,3 +1,10 @@
+# Boss Music
+## Boss-based
+The music of the boss is the same as the boss would have in Vanilla even if the boss is at another check.
+## Check-based
+The music of bosses depends on the check that the boss is replacing or stays Vanilla if boss is not randomized.
+## Random
+Boss music is a random battle track.
 # Boss Pools
 ## Normal Bosses
 ### Vanilla normal bosses
