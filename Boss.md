@@ -7,7 +7,7 @@ Shuffles normal bosses with normal bosses only.
 ### Randomize normal bosses with all bosses
 Shuffle normal bosses in a pool with other bosses.
 ### Which Bosses are Normal Bosses?
-Chernobog, Camael + Power x2, Moloch + Orobas x2 + Flauros, Lucifer (Normal and True), Abdiel (Shakan and Summit), Vasuki, 
+Chernobog, Camael + Power x2, Moloch + Orobas x2 + Flauros, Lucifer (Normal and True, Setting), Abdiel (Shakan and Summit), Vasuki, 
 Zeus (Empyrean Key and Demeter Quest), Odin, Zeus + Odin, Beelzebub, Arahabaki, Zouchouten (4 Turn), Koumokuten (4 Turn), Jikokuten (4 Turn), 
 Bishamonten (4 Turn), Khonsu (Creation and Vengeance), Asura + Mithras, Amon, Fionn MacCumhaill (Shinagawa and Taito), Uriel + Gabriel + Raphael, Baal, 
 Huang Long, Maria, Danu, Inanna, Hydra, Eligor + Andras x2, Nuwa (Diet Building), Anahita, Khonsu Ra, Abdiel (Nahobino), Nuwa (Nahobino), Tsukuyomi,
@@ -61,3 +61,26 @@ Melchizedek x3, Sraosha, Alilat, Belial, Michael, Pazuzu, Lahmu (Jojozi Temple),
 Leanan Sidhe + Ippon-Datara, Apsaras, Principality x2, Lilim x5, Dionysus, Black Frost, Futsunushi, Adramelech, Preta x6, Oni, Preta x 3, Dormarth, Nozuchi + Kodama x2, Pisaca x4, Zhen x3, Zhen x4, Zhen x5, Yakshini, Onyankopon, Anansi, Kudlak + Black Ooze x5, Kresnik, 
 Power (Shinjuku Start + Power Gauntlet), Power x2 (Shinjuku + Power Gauntlet), Power x3 (Power Gauntlet), Power x5 (Power Gauntlet), Isis + Lamia x2, Dominion x2 + Power x2, School Fights (Andras + Rakshasa, Rakshasa + Incubus, Incubus + Andras, Rakshasa x2 + Andras, Andras x2 + Rakshasa, 
 Aitvaras x2 + Incubus x2, Tsuchigumo + Oni, Oni + Rakshasa, Manananggal + Incubus, Shiki-Ouji + Aitvaras x2, Manananggal + Shiki-Ouji x2)
+
+# Boss Settings
+## General
+### Scale boss damage to check (Recommended)
+Based on the difference in level between the boss and the check they replace the damage dealt modifier is reduced or increased to roughly match the damage of the check even if the boss is using skills of different damage tiers.
+### Boss press turns match check
+Adjusts press turns so a boss has at least the same amount of press turns as the check they replace.
+### Randomize Lucifer
+Includes both versions of Lucifer in the normal boss pool.
+### No story boss ambush until after Hydra check
+Prevents the checks for Mandrake Abcess, Glasya-Labolas and Hydra to be an ambush, meaning the player always moves first.
+### Ambushes are dependent on boss where possible
+Bosses which are usually ambush fights keep that property even if at a different check. Exceptions are abcesses and certain punishing foes which can never be ambushes.
+### Nerf bosses' healing skills
+Reduce the effectiveness of healing skills of bosses by half. Useful to prevent getting softlocked due to bosses having healing unproportional to their new HP.
+### Bosses' instakill susceptibility matches check
+The instakill susceptibility is tied to the check.
+## Ishtar's press turns
+In order to not have 8 versions of Ishtar in the boss pool, with their only difference being the press tone amount, Ishtar is consolidated into 1 boss.
+This means the amount of pillars deactivated in Chiyoda makes no difference on the strength of the Ishtar check.
+The press turn amount of the Ishtar boss can be set manually or randomly, though 1 turn Ishtar can still use Dreadful Gleam.
+
+
