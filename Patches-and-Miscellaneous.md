@@ -4,7 +4,7 @@ If the wrong demon uses a unique skill, the game will hang until the skip animat
 ## Buff guest Yuzuru to make first Labolas check easier
 This buffs the first guest version of Yuzuru to level 99 to make the Glasya-Labolas check easier to defeat. Also effects the guest Yuzuru for the Khonsu check in CoV, but not the one for the Shohei Yakumo + Nuwa check.
 ## Unlock all fusions from the start
-Unlock all fusions from the start, by removing the requirement for fusion flags. In CoC the True Neutral Ending still requires having beat the questlines for Shiva, Khonsu Ra and Fionn MacCumhaill at least one time.
+Unlock all fusions from the start, by removing the requirement for fusion flags. In CoC the True Neutral Ending still requires having beat the quest lines for Shiva, Khonsu Ra and Fionn MacCumhaill at least one time, since the flag is used to determine TNE access even if the fusion is available without the flag.
 # Miscellaneous
 ## EXP Multiplier
 Multiplies all sources of experiences by the selected multiplier.
