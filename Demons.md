@@ -1,7 +1,7 @@
 # Demon Settings
 ## Randomize Levels
 Shuffles the level of demons around, with the restriction of maintaining a valid set of fusions and special fusions. This also adds several fusion recipes for normally unfusable races to the fusion chart.<br>
-As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 who aren’t guaranteed to able to be fused since they can be recruited (level 5 is ignored due to Neko Shogun not being able to be recruited. It also changes the fusion accident only demons to be available in normal fusion. 
+As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 who aren’t guaranteed to able to be fused since they can be recruited (level 5 is ignored due to Neko Shogun not being able to be recruited. It also changes the fusion accident only demons to be available in normal fusion. <br>
 If a demon replaces a demon that was originally a special fusion, it will now be a special fusion.
 Element demons will always be between level 15 and 25.
 Furthermore this setting also replaces the encounters on the overworld with demons of the same level, designating a replacement for each one, which can be seen in the encounterResults debug file. This also causes normally unrecruitable demons to receive a new talking tone so they can be recruited.
@@ -13,10 +13,10 @@ Only works when skills are randomized. This setting reduces the skills that can 
 Randomizes the innate skills of demons, the Nahobino, and guests. The innate pool includes several enemy only innates excluding ones without effect on player side. The innates Moirae Cutter, Moirae Spinner and Moirae Measurer, are limited to only be assigned to the demons who had them originally since they otherwise would never display their effect. Furthermore several innates are banned from being the Nahobino’s innate since they would have no effect.
 Certain innates also have to meet conditions to be able to be assigned in order to display their effects such as Biondetta not being assigned to demons of certain races and Enhancer and Gestalt innates requiring positive skill potential or a skill of their respective type in the demon’s skill set.
 ## Weight Skills by Potentials
-Modifies the weight of skills by their respective potential, making it impossible for demons to receive skills with negative skill potential and more likely to obtain skills with positive skill potential. The weight is also modified by the demon’s stats making either magic or physical skills more likely.
+Modifies the weight of skills by their respective potential, making it impossible for demons to receive skills with negative skill potential and more likely to obtain skills with positive skill potential. The weight is also modified by the demon’s stats making either magic or physical skills more likely.<br>
 This also adds conditions that certain skills have to pass to be assigned to a demon such as pleromas requiring the demon to have a skill of that element or positive skill potential, or only allowing charge and concentrate if the demon has a skill of their damage type or leans towards physical or magical.
 ## Randomize Potentials
-Randomizes skill potentials for demons and guests. In the process of generating random potentials the chance for negative potentials gets smaller the more negative potentials the demon already has.
+Randomizes skill potentials for demons and guests. In the process of generating random potentials the chance for negative potentials gets smaller the more negative potentials the demon already has.<br>
 Every demon has non neutral potential in 3 to 9 categories, which are limited to -7/+7 (-4/+4 for recovery and support).
 ## Scale Potentials to Level
 Using a function based on potential distribution of the base game, potentials of demons are scaled to the level of the demon. 
