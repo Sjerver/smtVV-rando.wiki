@@ -9,7 +9,7 @@ Unlock all fusions from the start, by removing the requirement for fusion flags.
 ## EXP Multiplier
 Multiplies all sources of experiences by the selected multiplier.
 ## Chance for basic enemies to receive additional press turns
-Press turns of basic enemies are tied to the demon they replaced. This grants all of them a chance to receive 1 additional press turns.
-Most enemies have 1 press turn normally with some exceptions, whoever replaced Tsuchigumo for example.
-If set to 1, all basic enemies will have 2 press turns, with some having 3.
+Press turns of basic enemies are tied to the demon they replaced. This grants all of them a chance to receive 1 additional press turns.<br>
+Most enemies have 1 press turn normally with some exceptions, whoever replaced Tsuchigumo for example.<br>
+If set to 1, all basic enemies will have 2 press turns, with some having 3.<br>
 The amount of experience and macca dropped is increased for enemies with more than one press turn, as it is in the vanilla game.
