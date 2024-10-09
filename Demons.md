@@ -5,7 +5,7 @@ As a result all demons can be fused with the exception of the demons from level 
 Element demons will always be between level 15 and 25.
 Furthermore this setting also replaces the encounters on the overworld with demons of the same level, designating a replacement for each one, which can be seen in the encounterResults debug file. This also causes normally unrecruitable demons to receive a new talking tone so they can be recruited.
 ## Randomize Skills
-Randomizes the skills available on demons, the Nahobino, proto-fiend essences, as well as guests. Every demon is guaranteed to have at least one active skill in their starting skill list.
+Randomizes the skills available on demons, the Nahobino, proto-fiend essences, as well as guests. Every demon is guaranteed to have at least one active skill in their starting skill list. During the randomization process, skills that the randomizer has not assigned to a demon yet, have a slightly higher chance of being chosen.
 ## Scale Skills to Level 
 Only works when skills are randomized. This setting reduces the skills that can be assigned to a demon to skills that can be learned around that level in the base game. Depending on the level of the demon the level range varies but is usually 3 level below and 3 level above, with slightly higher ranges for really low and high level demons.
 ## Randomize Innate Skills
@@ -37,4 +37,4 @@ Overwrites the setting “Unique Skill can show up more than once” to restrict
 ## Include Enemy Only Skills in Skill Pool
 Adds the following enemy only skills to the skill pool used to assign random skills: Impaler’s Revenge, Moonlight Frost (Tsukuyomi), Frenzy, Galvanic Slash, Red Capote (Matador Boss), Dreadful Gleam, Purgatorium, Impetus, Inferno of God, Hailstorm of God, Lightning of God, Tornado of God, Cold Dark Matter, Hot Dark Matter, Freikugel (Lucifer), Gaea Rage (Lucifer), Magma Axis, Javelin Rain (Lucifer), Xeros Beat, Deadly Fury (Lucifer), Wild Dance, Contempt of God, Freikugel (Demi-fiend Boss), Sonic Boom, Evil Gleam, Abyssal Beckoning, Seething Mansemat, Untainted Wind, Boundless Sea
 ## Include Magatsuhi Skills in Skill Pool
-Adds magatsuhi skills to the skill pool used to assign random skills. Only magatsuhi skills which do not require more than one demon to be used are added. Furthermore each demon is limited to only include 1 magatsuhi skill in their skill list. The Nahobino has a lower chance to start with a magatsuhi skill.
+Adds magatsuhi skills to the skill pool used to assign random skills. Only magatsuhi skills which do not require more than one demon to be used are added. Magatsuhi skills have a lower chance to be added to a demon's skill set and each demon is limited to only include 1 magatsuhi skill in their skill set. The Nahobino has a lower chance to start with a magatsuhi skill.
