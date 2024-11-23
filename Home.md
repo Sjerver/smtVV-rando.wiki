@@ -14,3 +14,15 @@ Welcome to the smtVV-rando wiki, where you can find in depth information about c
 * Normally two demons which result in a special fusion do not result in a normal fusion. For the sake of simplicity they now are fusable normally. (Example: Barong and Rangda can not be fused normally because they are the requirement for special fusion Shiva. The randomizer adds a normal fusion of Barong + Rangda = Chimera according to normal fusion chart rules.)
 * In order to allow for more flexible assignment of random races and level, additional fusion combinations for previously unfusable races have been added to the fusion chart.
 
+## Fusion Chart
+![Randomizer Fusion Chart Changes](https://github.com/user-attachments/assets/f9a7b4ba-0d37-435f-b484-5c57f908ba3a)
+
+## Swap Cutscene Models
+With this setting, the models used in all dialogue scenes and cutscenes get swapped with the model of who they are replaced by. This mostly affects bosses but also demons who join through events.
+This settings is currently marked as experimental. While the game should be playable, there is always a chance that some rare edgecase could softlock or crash the game. In order to progress in these circumstances, please redo the randomization via the Last Seed button without this setting enabled.
+Furthermore there are currently several limitations for when models cannot be swapped:
+* NPCs that need to be talked to in the story or for a quest are limited by the size of the demon
+* Also NPCs who would overlap necessary NPCs with their model are also not swapped
+* In certain events demon models use a special type of lightning that not all demons have, and therefore cannot be always swapped
+* If a cutscenes contains demons from a boss fight with more than one demon and is replaced by a fight with only one, only one of the demons will change their model in the cutscene (Ex: Odin and Zeus get replaced by Metatron, only Odin's model changes in the cutscene)
+
