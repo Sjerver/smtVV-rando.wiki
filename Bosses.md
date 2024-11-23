@@ -20,7 +20,7 @@ Bishamonten (4 Turn), Khonsu (Creation and Vengeance), Asura + Mithras, Amon, Fi
 Huang Long, Maria, Danu, Inanna, Hydra, Eligor + Andras x2, Nuwa (Diet Building), Anahita, Khonsu Ra, Abdiel (Nahobino), Nuwa (Nahobino), Tsukuyomi,
 Cleopatra, Mephisto, Artemis, Dagda, Konohana Sakuya, Matador, Daisoujou, Hell Biker, Black Rider, White Rider, Red Rider, Pale Rider, Mother Harlot,
 Trumpeter, King Frost, Loup-garou, Eisheth, Naamah, Naamah + Glasya-Labolas, Glasya-Labolas, Lahmu (Vengeance), Lahmu (Creation Tentacles),
-Lahmu (Creation), Shohei Yakumo, Shohei Yakumo + Nuwa, Abdiel + Dazai, Yuzuru Atsuta, Agrat, Lilith, Samael, Belphegor, Loki, Surt, Ishtar (see Ishtar Settings), Arioch, Amanozako, Zaou-Gongen + Kurama Tengu, Metatron, Tiamat, Mastema, Tehom, Turbo Granny, Vouivre, Yamata no Orochi (8 Turn), Atavaka + Rakshasa, Thor, Norn + Dis x3, 
+Lahmu (Creation), Shohei Yakumo, Shohei Yakumo + Nuwa, Abdiel + Dazai, Yuzuru Atsuta, Agrat, Lilith, Samael, Belphegor, Loki, Surt, Ishtar (see Ishtar Settings), Arioch, Amanozako, Zaou-Gongen + Kurama Tengu, Metatron, Tiamat, Mastema, Tehom, Turbo Granny, Vouivre, Yamata no Orochi (8 Turn), Atavaka + Rakshasa, Thor, Norn + Dis x3, Marici
 
 ## Abscess Bosses
 ### Vanilla normal bosses
