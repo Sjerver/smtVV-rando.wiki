@@ -15,7 +15,7 @@ Welcome to the smtVV-rando wiki, where you can find in depth information about c
 * In order to allow for more flexible assignment of random races and level, additional fusion combinations for previously unfusable races have been added to the fusion chart.
 
 ## Fusion Chart
-The following fusion combinations are always added to the fusion chart:
+# The following fusion combinations are always added to the fusion chart:
 * Herald + Drake => Primal
 * Herald + Tyrant => Devil
 * Beast + Kunitsu => UMA
@@ -27,7 +27,7 @@ The following fusion combinations are always added to the fusion chart:
 * Vile + Fury => Fiend
 * Foul + Wargod => Fiend
 * Haunt + Wargod => Fiend
-The following fusion combinations are added when races are randomized:
+# The following fusion combinations are added when races are randomized:
 * Devil + Tyrant => Primal
 * Devil + Herald => Primal
 * Drake + Dragon => Primal
