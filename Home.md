@@ -63,5 +63,5 @@ Furthermore there are currently several limitations for when models cannot be sw
 * NPCs that need to be talked to in the story or for a quest are limited by the size of the demon
 * Also NPCs who would overlap necessary NPCs with their model are also not swapped
 * In certain events demon models use a special type of lightning that not all demons have, and therefore cannot be always swapped
-* If a cutscenes contains demons from a boss fight with more than one demon and is replaced by a fight with only one, only one of the demons will change their model in the cutscene (Ex: Odin and Zeus get replaced by Metatron, only Odin's model changes in the cutscene)
+* If a cutscenes contains demons from a boss fight with at least two demon and is replaced by a fight with only one, only one of the demons will change their model in the cutscene (Ex: Odin and Zeus get replaced by Metatron, only Odin's model changes in the cutscene)
 
