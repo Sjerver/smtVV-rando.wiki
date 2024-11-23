@@ -15,7 +15,46 @@ Welcome to the smtVV-rando wiki, where you can find in depth information about c
 * In order to allow for more flexible assignment of random races and level, additional fusion combinations for previously unfusable races have been added to the fusion chart.
 
 ## Fusion Chart
-![Randomizer Fusion Chart Changes](https://github.com/user-attachments/assets/f9a7b4ba-0d37-435f-b484-5c57f908ba3a)
+The following fusion combinations are always added to the fusion chart:
+* Herald + Drake => Primal
+* Herald + Tyrant => Devil
+* Beast + Kunitsu => UMA
+* Kunitsu + Wilder => UMA
+* Lady + Megami => Enigma
+* Femme + Megami => Enigma
+* Vile + Lady => Qadistu
+* Drake + Lady => Qadistu
+* Vile + Fury => Fiend
+* Foul + Wargod => Fiend
+* Haunt + Wargod => Fiend
+The following fusion combinations are added when races are randomized:
+* Devil + Tyrant => Primal
+* Devil + Herald => Primal
+* Drake + Dragon => Primal
+* Primal + Fiend => Devil
+* Vile + Deity => Devil
+* Vile + Herald => Devil
+* Genma + Deity => Enigma
+* Raptor + Megami => Enigma
+* Holy + Lady => Enigma
+* Kishin + Devil => Fiend
+* Foul + Fury => Fiend
+* Kishin + Foul => Fiend
+* Wargod + Tyrant => Fiend
+* Holy + Tyrant => Fiend
+* Haunt + Genma => Fiend
+* Haunt + Kishin => Fiend
+* Wilder + Avatar => Fiend
+* Devil + Wargod => Fiend
+* Genma + Foul => Fiend
+* Raptor + Kunitsu => UMA
+* Beast + Avatar => UMA
+* Vile + Snake => Qadistu
+* Jaki + Megami => Qadistu
+* Wilder + Femme => Qadistu
+* Tyrant + Lady => Qadistu
+
+
 
 ## Swap Cutscene Models
 With this setting, the models used in all dialogue scenes and cutscenes get swapped with the model of who they are replaced by. This mostly affects bosses but also demons who join through events.
