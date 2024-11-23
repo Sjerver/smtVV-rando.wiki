@@ -1,7 +1,7 @@
 # Demon Settings
 ## Randomize Levels
 Shuffles the level of demons around, with the restriction of maintaining a valid set of fusions and special fusions. This also adds several fusion recipes for normally unfusable races to the fusion chart.<br>
-As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 who aren’t guaranteed to able to be fused since they can be recruited (level 5 is ignored due to Neko Shogun not being able to be recruited. It also changes the fusion accident only demons to be available in normal fusion. <br>
+As a result all demons can be fused with the exception of the demons from level 1-4 and 6-8 (level 5 is exempt of this due to Neko Shogun not being able to be recruited) who aren’t guaranteed to able to be fused normally since they can be recruited, but will be availabe as a special fusion. It also changes the fusion accident only demons to be available in normal fusion. <br>
 If a demon replaces a demon that was originally a special fusion, it will now be a special fusion.
 Element demons will always be between level 15 and 25.<br>
 Furthermore this setting also replaces the encounters on the overworld with demons of the same level, designating a replacement for each one, which can be seen in the encounterResults debug file. This also causes normally unrecruitable demons to receive a new talking tone so they can be recruited.
@@ -13,7 +13,7 @@ Only works when skills are randomized. This setting reduces the skills that can 
 Randomizes the innate skills of demons, the Nahobino, and guests. The innate pool includes several enemy only innates excluding ones without effect on player side. The innates Moirae Cutter, Moirae Spinner and Moirae Measurer, are limited to only be assigned to the demons who had them originally since they otherwise would never display their effect. Furthermore several innates are banned from being the Nahobino’s innate since they would have no effect.<br>
 Certain innates also have to meet conditions to be able to be assigned in order to display their effects such as Biondetta not being assigned to demons of certain races and Enhancer and Gestalt innates requiring positive skill potential or a skill of their respective type in the demon’s skill set.
 ## Weight Skills by Potentials
-Modifies the weight of skills by their respective potential, making it impossible for demons to receive skills with negative skill potential and more likely to obtain skills with positive skill potential. The weight is also modified by the demon’s stats making either magic or physical skills more likely.<br>
+Modifies the weight of skills by their respective potential, making it less likely for demons to receive skills with negative skill potential and more likely to obtain skills with positive skill potential. The weight is also modified by the demon’s stats making either magic or physical skills more likely.<br>
 This also adds conditions that certain skills have to pass to be assigned to a demon such as pleromas requiring the demon to have a skill of that element or positive skill potential, or only allowing charge and concentrate if the demon has a skill of their damage type or leans towards physical or magical.
 ## Randomize Potentials
 Randomizes skill potentials for demons and guests. In the process of generating random potentials the chance for negative potentials gets smaller the more negative potentials the demon already has.<br>
@@ -26,9 +26,9 @@ Allows unique skills to be assigned to more than one demon.
 Randomizes the races of demons. In order to have more freedom in the algorithm normally unfusable races obtain several new recipes in the fusion chart.
 There will always be 4 Element demons, other races can vary in demon amount, though the distribution attempts to follow base game race distribution.
 ## Randomize Alignment
-Randomizes the alignment of demons.
-## Same Level for Quest Join Demons
-This replaces all demon joins with their designated replacement when levels are randomized. Otherwise which demons join through quests would stay the same allowing to potentially obtain high level demons early, which is especially helpful with more challenging settings.
+Randomizes the alignment of demons. Relevant for alignment based magatsuhi skills from periapts.
+## Randomize Demon Joins
+This replaces all demon joins with their designated randomized replacement when levels are randomized. Otherwise which demons join through quests would stay the same allowing to potentially obtain high level demons early, which is especially helpful with more challenging settings.
 ## Randomize Stat Modifiers
 Randomizes the stat modifiers used to calculate a demon or guests stats. The average of a demon’s stat modifier is limited to the range of averages from the base game. 
 ## Reduce Compendium Cost Drastically
