@@ -39,5 +39,6 @@ Overwrites the setting “Unique Skill can show up more than once” to restrict
 Adds the following enemy only skills to the skill pool used to assign random skills: Impaler’s Revenge, Moonlight Frost (Tsukuyomi), Frenzy, Galvanic Slash, Red Capote (Matador Boss), Dreadful Gleam, Purgatorium, Impetus, Inferno of God, Hailstorm of God, Lightning of God, Tornado of God, Cold Dark Matter, Hot Dark Matter, Freikugel (Lucifer), Gaea Rage (Lucifer), Magma Axis, Javelin Rain (Lucifer), Xeros Beat, Deadly Fury (Lucifer), Wild Dance, Contempt of God, Freikugel (Demi-fiend Boss), Sonic Boom, Evil Gleam, Abyssal Beckoning, Seething Mansemat, Untainted Wind, Boundless Sea
 ## Include Magatsuhi Skills in Skill Pool
 Adds magatsuhi skills to the skill pool used to assign random skills. Only magatsuhi skills which do not require more than one demon to be used are added. Magatsuhi skills have a lower chance to be added to a demon's skill set and each demon is limited to only include 1 magatsuhi skill in their skill set. The Nahobino has a lower chance to start with a magatsuhi skill.
+Disclaimer: Auto-battle may allow usage of magatsuhi skills without using up the magatsuhi gauge.
 ## Ensure all Unique Skills are Available
 Forces all unique skills (counting enemy only ones if included in pool) to be assigned to at least one demon.
