@@ -67,7 +67,7 @@ Shuffle minibosses in a pool with other bosses.
 Melchizedek x3, Sraosha, Alilat, Belial, Michael, Pazuzu, Lahmu (Jojozi Temple), Lamia x2 + Anzu x2 (Jozoji Temple), Shiki-Ouji, 
 Leanan Sidhe + Ippon-Datara, Apsaras, Principality x2, Lilim x5, Dionysus, Black Frost, Futsunushi, Adramelech, Preta x6, Oni, Preta x 3, Dormarth, Nozuchi + Kodama x2, Pisaca x4, Zhen x3, Zhen x4, Zhen x5, Yakshini, Onyankopon, Anansi, Kudlak + Black Ooze x5, Kresnik, 
 Power (Shinjuku Start + Power Gauntlet), Power x2 (Shinjuku + Power Gauntlet), Power x3 (Power Gauntlet), Power x5 (Power Gauntlet), Isis + Lamia x2, Dominion x2 + Power x2, School Fights (Andras + Rakshasa, Rakshasa + Incubus, Incubus + Andras, Rakshasa x2 + Andras, Andras x2 + Rakshasa, 
-Aitvaras x2 + Incubus x2, Tsuchigumo + Oni, Oni + Rakshasa, Manananggal + Incubus, Shiki-Ouji + Aitvaras x2, Manananggal + Shiki-Ouji x2)
+Aitvaras x2 + Incubus x2, Tsuchigumo + Oni, Oni + Rakshasa, Manananggal + Incubus, Shiki-Ouji + Aitvaras x2, Manananggal + Shiki-Ouji x2, Agrat Illusion)
 
 # Boss Settings
 ## General
@@ -96,4 +96,12 @@ The press turn amount of the Ishtar boss can be set manually or randomly, though
 
 ## Boss Resistances
 ### Randomize Resistances
-Enables the boss resistance randomizer.
+Enables the boss resistance randomizer. Does not affect enemies in normal encounters.
+### Scale Resistances to Check
+Bosses at lower level checks are more likely to have weaker resistances (more weakness, less null/drain/repels), while bosses at higher level checks are more likely to have stronger affinities.
+### Consistent Weakness Count for Boss (or Check)
+Forces bosses to have the same number of weakness as the original boss they replace.
+### Sync to Player Version if Possible
+Boss demons that are in the compendium will match the playable version's affinities unless that conflicts with another boss resistance setting.
+### Diversify Resistances
+Ensures there's a balance of bosses that are weak in each affinity, as well as bosses that resist/null/drain/repel each affinity.
