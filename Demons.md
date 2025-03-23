@@ -7,7 +7,9 @@ Element demons will always be between level 15 and 25.<br>
 Furthermore this setting also replaces the encounters on the overworld with demons of the same level, designating a replacement for each one, which can be seen in the encounterResults debug file. This also causes normally unrecruitable demons to receive a new talking tone so they can be recruited.
 ## Randomize Skills
 Randomizes the skills available on demons, the Nahobino, proto-fiend essences, as well as guests. Every demon is guaranteed to have at least one active skill in their starting skill list. During the randomization process, skills that the randomizer has not assigned to a demon yet, have a slightly higher chance of being chosen.
-## Scale Skills to Level 
+## Weight Skills by Level 
+Only works when skills are randomized. This is a middle-ground setting that makes weaker skills more likely to appear on low level demons and stronger skills more likely on high level demons while still allowing a small chance to get powerful skills early.
+## Strictly Scale Skills to Level 
 Only works when skills are randomized. This setting reduces the skills that can be assigned to a demon to skills that can be learned around that level in the base game. Depending on the level of the demon the level range varies but is usually 3 level below and 3 level above, with slightly higher ranges for really low and high level demons.
 ## Randomize Innate Skills
 Randomizes the innate skills of demons, the Nahobino, and guests. The innate pool includes several enemy only innates excluding ones without effect on player side. The innates Moirae Cutter, Moirae Spinner and Moirae Measurer, are limited to only be assigned to the demons who had them originally since they otherwise would never display their effect. Furthermore several innates are banned from being the Nahobino’s innate since they would have no effect.<br>
@@ -33,6 +35,8 @@ This replaces all demon joins with their designated randomized replacement when 
 Randomizes the stat modifiers used to calculate a demon or guests stats. The average of a demon’s stat modifier is limited to the range of averages from the base game. 
 ## Reduce Compendium Cost Drastically
 Reduces the compendium cost of demons to be 1/10 of what it would usually be, mainly useful to offset the costs of high level skills.
+## Improve Special Fusions
+Demons obtained from special fusions will have improved stats/potentials/affinities compared to other demons at the same level.
 ## Restrict Lunation Flux to one demon
 Overwrites the setting “Unique Skill can show up more than once” to restrict Lunation Flux to one demon. No effect on other unique skills.
 ## Include Enemy Only Skills in Skill Pool
@@ -40,5 +44,23 @@ Adds the following enemy only skills to the skill pool used to assign random ski
 ## Include Magatsuhi Skills in Skill Pool
 Adds magatsuhi skills to the skill pool used to assign random skills. Only magatsuhi skills which do not require more than one demon to be used are added. Magatsuhi skills have a lower chance to be added to a demon's skill set and each demon is limited to only include 1 magatsuhi skill in their skill set. The Nahobino has a lower chance to start with a magatsuhi skill.
 Disclaimer: Auto-battle may allow usage of magatsuhi skills without using up the magatsuhi gauge.
-## Ensure all Unique Skills are Available
-Forces all unique skills (counting enemy only ones if included in pool) to be assigned to at least one demon.
+## Force and Minimize Appearance of Skills in Learnsets
+Forces all skills to be assigned to at least one demon and avoids excessively putting any one skill on several demons.
+## Skills are Limited by Max MP of Demon
+Demons will only know skills that they can cast at least twice. Helps make MP management easier early game.
+## Shuffle Demons' Voices
+Causes demons in battle, the overworld, haunts, and some cutscenes to have their voices swapped with each other. Each voice will still be used by one demon.
+## Shuffle Voice Lines Individually
+Each demon's voice line type (attack, magic, death, etc) will be randomly swapped with another demon's voice line of that type. This will result in a single demon using voice lines from several other demons.
+## Randomize Resistances
+Randomizes the resistances of normal enemy and player demons, excluding bosses.
+## Always at Least One Weakness/Resistance
+Only works when resistances are randomized. Ensures all demons have one weakness and one resist or better affinity
+## Scale-Elemental Resistances to Level
+Only works when resistances are randomized. Lower level demons will have more weaker elemental affinities (more weakness, less null/drain/repel) while higher level demons will have stronger ones.
+## Scale Phys Resistance to Level
+Only works when resistances are randomized. Lower level demons will not null/drain/repel physical damage, while higher level demons will have a chance to have these stronger phys affinities.
+## Weight Resistance by Potential
+Only works when resistances are randomized. Demons are more likely to resist/null/drain/repel affinities that match their positive potentials and are more likely to be weak to affinities that match their negative potentials.
+## Diversify Resistances
+Only works when resistances are randomized. Ensures there's a balanced number of demons that are weak to every affinity, as well as resist/null/drain/repel each affinity.
