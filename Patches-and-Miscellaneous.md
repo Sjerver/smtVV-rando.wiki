@@ -13,3 +13,7 @@ Press turns of basic enemies are tied to the demon they replaced. This grants al
 Most enemies have 1 press turn normally with some exceptions, whoever replaced Tsuchigumo for example.<br>
 If set to 1, all basic enemies will have 2 press turns, with some having 3.<br>
 The amount of experience and macca dropped is increased for enemies with more than one press turn, as it is in the vanilla game.
+## Randomize Navigator Stats
+Randomizes navigators' item pools and chance to find demons over items
+## Navigator Model Swap
+Replaces all navigators with randomized demons. Best used with cutscene model swaps, otherwise you will sometimes need to load a save to see the updated model when a new navigator joins.
