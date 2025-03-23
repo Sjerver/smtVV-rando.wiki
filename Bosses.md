@@ -67,7 +67,7 @@ Shuffle minibosses in a pool with other bosses.
 Melchizedek x3, Sraosha, Alilat, Belial, Michael, Pazuzu, Lahmu (Jojozi Temple), Lamia x2 + Anzu x2 (Jozoji Temple), Shiki-Ouji, 
 Leanan Sidhe + Ippon-Datara, Apsaras, Principality x2, Lilim x5, Dionysus, Black Frost, Futsunushi, Adramelech, Preta x6, Oni, Preta x 3, Dormarth, Nozuchi + Kodama x2, Pisaca x4, Zhen x3, Zhen x4, Zhen x5, Yakshini, Onyankopon, Anansi, Kudlak + Black Ooze x5, Kresnik, 
 Power (Shinjuku Start + Power Gauntlet), Power x2 (Shinjuku + Power Gauntlet), Power x3 (Power Gauntlet), Power x5 (Power Gauntlet), Isis + Lamia x2, Dominion x2 + Power x2, School Fights (Andras + Rakshasa, Rakshasa + Incubus, Incubus + Andras, Rakshasa x2 + Andras, Andras x2 + Rakshasa, 
-Aitvaras x2 + Incubus x2, Tsuchigumo + Oni, Oni + Rakshasa, Manananggal + Incubus, Shiki-Ouji + Aitvaras x2, Manananggal + Shiki-Ouji x2, Agrat Illusion)
+Aitvaras x2 + Incubus x2, Tsuchigumo + Oni, Oni + Rakshasa, Manananggal + Incubus, Shiki-Ouji + Aitvaras x2, Manananggal + Shiki-Ouji x2), Agrat Illusion
 
 # Boss Settings
 ## General
