@@ -85,9 +85,15 @@ Bosses which are usually ambush fights keep that property even if at a different
 Reduce the effectiveness of healing skills of bosses by half. Useful to prevent getting softlocked due to bosses having healing unproportional to their new HP.
 ### Bosses' instakill susceptibility matches check
 The instakill susceptibility is tied to the check.
+### No Early Phys Immunity
+Bosses that null/drain/repel physical damage will not appear early in the run.
+### Chance for Bosses to Receive Additional Press Turns
+Adds extra press turns to bosses for an extra challenge. The whole number will always be added and the decimal number is a chance for an additional press turn. At the max value of 7, all bosses will have the maximum possible 8 press turns. At the min value of 0, bosses will have their normal turn count.
 ## Ishtar's press turns
 In order to not have 8 versions of Ishtar in the boss pool, with their only difference being the press tone amount, Ishtar is consolidated into 1 boss.
 This means the amount of pillars deactivated in Chiyoda makes no difference on the strength of the Ishtar check.
 The press turn amount of the Ishtar boss can be set manually or randomly, though 1 turn Ishtar can still use Dreadful Gleam.
 
-
+## Boss Resistances
+### Randomize Resistances
+Enables the boss resistance randomizer.
