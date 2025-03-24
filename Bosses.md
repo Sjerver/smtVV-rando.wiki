@@ -97,10 +97,11 @@ The press turn amount of the Ishtar boss can be set manually or randomly, though
 ## Boss Resistances
 ### Randomize Resistances
 Enables the boss resistance randomizer. Does not affect enemies in normal encounters.
+Tehom and Masakado's resistances are not randomized, as their AI depends on their elemental weaknesses.
 ### Scale Resistances to Check
-Bosses at lower level checks are more likely to have weaker resistances (more weakness, less null/drain/repels), while bosses at higher level checks are more likely to have stronger affinities.
+Bosses have similiar resistances to the check they replace. This means that bosses at lower level checks are more likely to have weaker resistances (more weakness, less null/drain/repels), while bosses at higher level checks are more likely to have stronger affinities.
 ### Consistent Weakness Count for Boss (or Check)
-Forces bosses to have the same number of weakness as the original boss they replace.
+Forces bosses to have the same number of weaknesses. If the resistances are scaled to the check, they instead have the same amount of weaknesses as the check they replace.
 ### Sync to Player Version if Possible
 Boss demons that are in the compendium will match the playable version's affinities unless that conflicts with another boss resistance setting.
 ### Diversify Resistances
