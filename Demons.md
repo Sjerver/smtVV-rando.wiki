@@ -46,6 +46,7 @@ Adds magatsuhi skills to the skill pool used to assign random skills. Only magat
 Disclaimer: Auto-battle may allow usage of magatsuhi skills without using up the magatsuhi gauge.
 ## Force and Minimize Appearance of Skills in Learnsets
 Forces all skills to be assigned to at least one demon and avoids excessively putting any one skill on several demons.
+This setting might not fully work if Vanilla Skill Inheritance is selected.
 ## Skills are Limited by Max MP of Demon
 Demons will only know skills that they can cast at least twice. Helps make MP management easier early game.
 ## Shuffle Demons' Voices
