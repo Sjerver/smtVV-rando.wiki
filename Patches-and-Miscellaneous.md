@@ -5,6 +5,22 @@ If the wrong demon uses a unique skill, the game will hang until the skip animat
 This buffs the first guest version of Yuzuru to level 99 to make the Glasya-Labolas check easier to defeat. Also effects the guest Yuzuru for the Khonsu check in CoV, but not the one for the Shohei Yakumo + Nuwa check.
 ## Unlock all fusions from the start
 Unlock all fusions from the start, by removing the requirement for fusion flags. In CoC the True Neutral Ending still requires having beat the quest lines for Shiva, Khonsu Ra and Fionn MacCumhaill at least one time (in case for New Game+), since the flag is used to determine TNE access even if the fusion is available without the flag.
+## Skip non-essential cutscenes (Up to end of first Da'at)
+A non-essential cutscene is defined as cutscene that does not impact gameplay in any shape or form such as giving an item, resolving a quest or changing guests or navigators.
+A list of the currently skipped events:
+* After name input, it is not required to talk to the three groups of students
+* After the Yuzuru introduction scene, it is possible to proceed to the Tunnel immediately
+* The event after first treasure showcasing Tokyo Tower is skipped
+* The mandatory visit to the Cathedral of Shadows before the first abcess is no longer mandatory
+* In CoC: the Yuzuru event at the train is skipped
+* Amanozako talking about the demon of the tower is skipped
+* Meeting Goko is skipped
+## Only Remove Tutorials
+Removes tutorial events from the game. The following events count as an tutorial:
+* Various events between after the Daemon fight and including the first treasure
+* Collecting the first miman and visiting Gustave are optional. The reward for the first miman can now be gained without collecting one and is given when visiting Gustave.
+* The tutorials for attacking, Aogami debris, punishing foes, magatsu rails, abcesses, magatsuhi demons and subquest are skipped
+* The tutorial when entering the demon haunt is skipped, but entering the demon haunt once when Amanozako joins is still required
 # Miscellaneous
 ## EXP Multiplier
 Multiplies all sources of experiences by the selected multiplier.
