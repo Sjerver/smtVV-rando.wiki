@@ -116,7 +116,7 @@ There are various two turns or special actions skills that cannot be randomized,
 There are also skills that can never be chosen as a result of randomization either. Additionally to the skills named earlier this also includes "useless" skills for the enemy like Taunt, Trafuri or Recarm.
 ###Similiar Skill Rank
 Skills are assigned a skill rank internally in the game roughly based on how stong they are. This setting therefore only replaces skills with similiarly strong skills (+/-5 ranks).
-Unique and enemy only skills that do not have an skill rank originally are assigned a manually chosen for the process of the randomizer. These ranks are chosen by comparing them to already ranked skills. For a complete list and explanations view [this code snippet](https://github.com/Sjerver/smtVV-rando/blob/main/util/numbers.py#L854).
+Unique and enemy only skills that do not have an skill rank originally are assigned a manually chosen for the process of the randomizer. These ranks are chosen by comparing them to already ranked skills. For a complete list and explanations view [this code snippet](https://github.com/Sjerver/smtVV-rando/blob/main/util/numbers.py#L854)
 ###Allow Magatsuhi Skills
 Allows magatsuhi skills to be chosen in the normal skill pool for bosses. This includes magatsuhi skills that do not have an enemy version and therefore do not consume press turns.
 ###Allow Contempt of God
@@ -124,13 +124,13 @@ Contempt of God is included in the pool and is a treated as a Support type skill
 ###Preserve Elemental Slots per Boss
 This setting makes sure that the amount of elements and the 'slots' of these elements stay the same for a boss. See this example for Khonsu who normally has these skills: Agidyne, Hamaon, Mahamaon, Dark Sword, Karnak, Debilitate, Diarama. This means Khonsu has 3 elements (1xFire, 2xLight, 2xPhysical) as well as a Support and Recovery skill. The randomized skill set will therefore feature 3 different elements with the same structure (1-2-2) as well as Support and Recovery skill. A valid result could look like this:
 Elements: 1x Elec, 2x Force, 2x Almighty
-Agidyne -> Ziodyne
-Hamaon -> Mazan
-Mahamaon -> Zanma
-Dark Sword -> Divine Arrowfall
-Karnak -> Megidola
-Debilitate -> Luster Candy
-Diarama -> Diamrita 
+* Agidyne -> Ziodyne
+* Hamaon -> Mazan
+* Mahamaon -> Zanma
+* Dark Sword -> Divine Arrowfall
+* Karnak -> Megidola
+* Debilitate -> Luster Candy
+* Diarama -> Diamrita 
 ###Fill Empty Slots with Passives
 This fills up all the empty skill slots of bosses with additional passive skills. Passive skills that do not have any effect on bosses such as Life Aid or Inspiring Leader are not included.
 Additionally Pleromas/Poison Adept/Master will only be considered if they would be benefitial and resist/null/drain of the same element cannot appear in a boss skillset.
