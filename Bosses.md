@@ -106,3 +106,43 @@ Forces bosses to have the same number of weaknesses. If the resistances are scal
 Boss demons that are in the compendium will match the playable version's affinities unless that conflicts with another boss resistance setting.
 ### Diversify Resistances
 Ensures there's a balance of bosses that are weak in each affinity, as well as bosses that resist/null/drain/repel each affinity.
+
+
+## Boss Skills
+### Randomize Boss Skills
+Randomizes the skills of all bosses. Skills will only randomize into a skill of their same type, so Support -> Support, Ailment -> Ailment, Recovery -> Recovery, Damage-> Damage.
+To allow for a wider degree of randomization all damaging skills are combined into one type.
+There are various two turns or special actions skills that cannot be randomized, as they would heavily impact the AI of the boss. These skills include skills that summon other demons as well as extremely strong skills like Demi-fiend's Gaea Rage or Lucifer's stars. Skills that fully heal also are not changed.
+There are also skills that can never be chosen as a result of randomization either. Additionally to the skills named earlier this also includes "useless" skills for the enemy like Taunt, Trafuri or Recarm.
+###Similiar Skill Rank
+Skills are assigned a skill rank internally in the game roughly based on how stong they are. This setting therefore only replaces skills with similiarly strong skills (+/-5 ranks).
+Unique and enemy only skills that do not have an skill rank originally are assigned a manually chosen for the process of the randomizer. These ranks are chosen by comparing them to already ranked skills. For a complete list and explanations view [this code snippet](https://github.com/Sjerver/smtVV-rando/blob/main/util/numbers.py#L854).
+###Allow Magatsuhi Skills
+Allows magatsuhi skills to be chosen in the normal skill pool for bosses. This includes magatsuhi skills that do not have an enemy version and therefore do not consume press turns.
+###Allow Contempt of God
+Contempt of God is included in the pool and is a treated as a Support type skill in the randomization process.
+###Preserve Elemental Slots per Boss
+This setting makes sure that the amount of elements and the 'slots' of these elements stay the same for a boss. See this example for Khonsu who normally has these skills: Agidyne, Hamaon, Mahamaon, Dark Sword, Karnak, Debilitate, Diarama. This means Khonsu has 3 elements (1xFire, 2xLight, 2xPhysical) as well as a Support and Recovery skill. The randomized skill set will therefore feature 3 different elements with the same structure (1-2-2) as well as Support and Recovery skill. A valid result could look like this:
+Elements: 1x Elec, 2x Force, 2x Almighty
+Agidyne -> Ziodyne
+Hamaon -> Mazan
+Mahamaon -> Zanma
+Dark Sword -> Divine Arrowfall
+Karnak -> Megidola
+Debilitate -> Luster Candy
+Diarama -> Diamrita 
+###Fill Empty Slots with Passives
+This fills up all the empty skill slots of bosses with additional passive skills. Passive skills that do not have any effect on bosses such as Life Aid or Inspiring Leader are not included.
+Additionally Pleromas/Poison Adept/Master will only be considered if they would be benefitial and resist/null/drain of the same element cannot appear in a boss skillset.
+
+
+## Generic Boss Magatsuhi
+Generic Boss Magatsuhi refers to all bosses that can gather magatsuhi and do not have special attack on the next turn. This setting can be used to change which magatsuhi behaviour will apply: either Omagatoki:Critical as normal or Omagatoki:Pierce as it is in Godborn.
+###Vanilla
+All magatsuhi behaviour stays the same as it is in the game normally.
+###If possible: Omagatoki:Critical
+Adjusts the behaviour of all bosses where it is possible to Omagatoki:Critical.
+###If possible: Omagatoki:Pierce
+Adjusts the behaviour of all bosses where it is possible to Omagatoki:Pierce.
+###Random
+Randomly chooses between Omagatoki:Critical and Omagatoki:Pierce for every boss. Godborn behaviour is randomized seperately, and may not be the same as NewGame behaviour.
