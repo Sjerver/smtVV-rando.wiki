@@ -130,10 +130,20 @@ Elements: 1x Elec, 2x Force, 2x Almighty
 * Dark Sword -> Divine Arrowfall
 * Karnak -> Megidola
 * Debilitate -> Luster Candy
-* Diarama -> Diamrita 
-### Fill Empty Slots with Passives
-This fills up all the empty skill slots of bosses with additional passive skills. Passive skills that do not have any effect on bosses such as Life Aid or Inspiring Leader are not included.
+* Diarama -> Diamrita
+
+## Additional Passives on Bosses
+This fills up all empty skill slots of bosses with additional passive skills. 
+Passive skills that do not have any effect on bosses such as Life Aid or Inspiring Leader are not included.
 Additionally Pleromas/Poison Adept/Master will only be considered if they would be benefitial and resist/null/drain of the same element cannot appear in a boss skillset.
+### None
+Bosses will get no additional passives.
+### Fill Up All Empty Slots
+Bosses will get as many passives as they need to fill all of their eight skill slots.
+### Game Progression Scaling
+Bosses will get additional passives based on their level. They get one passive every 16 levels if possible.
+### Level Gap Scaling
+Bosses will get additional passives based on the level difference of their original level and their new level. They get one passive every 12 levels if possible.
 
 
 ## Generic Boss Magatsuhi
