@@ -70,19 +70,33 @@ Checks also have several flags, the following are the most relevant.
 If you can redo the check. Affected by the "Allow item in Repeatable Check" setting.
 True for all basic enemy drops and vending machine items.
 Additionally the following checks are counted as such:
-Koropokkur Jump (Gift), Iced Out (Mission), Lighting the Way (Mission), Stones of Malice (Mission), The Sleeping Sands (Mission), A Princess in a Pickle (Mission), An Incentive for Incense (Mission), A Need for Nectar (Mission)
+Koropokkur Jump (Gift), Iced Out (Mission), Lighting the Way (Mission), Stones of Malice (Mission), The Sleeping Sands (Mission), A Princess in a Pickle (Mission), An Incentive for Incense (Mission), A Need for Nectar (Mission), Agrat (Illusion) (Boss)
 ### Missable
 If you can completely miss the check, either due it being only available temporarily or being exclusive with another check. These checks cannot contain an important item.
 The following checks are missable:
-Chest 29 (The very first Chest), Prince of Her Dreams (Mission), Supply Run (Mission), In Pursuite of Knowledge (Mission), Infiltrate the Demon Feast (Mission), Unlock Lucifer (Devil Talisman) (Gift), 100% Compendium (Twinned Throne Periapt), Vending Machine Type 50 (Located in the very beginning of Minato), Boss Check: Bishamonten (Punishing Foe), 
+Chest 29 (The very first Chest), Prince of Her Dreams (Mission), Supply Run (Mission), In Pursuite of Knowledge (Mission), Infiltrate the Demon Feast (Mission), Unlock Lucifer (Devil Talisman) (Gift), 100% Compendium (Twinned Throne Periapt), Vending Machine Type 50 (Located in the very beginning of Minato),Boss Check: Yakshini, Boss Check: Bishamonten (Punishing Foe), Boss Check: Koumokuten (Punishing Foe), Boss Check: Jikokuten (Punishing Foe), Boss Check: Zouchouten (Punishing Foe), All School Fights, Boss Check: Inanna, Boss Check: Danu, Boss Check: Zhen (3/4/5x), Boss Check: Abdiel (Nahobino), Boss Check: Tsukuyomi, Boss Check: Lucifer (Phase 1), Boss Check: Lucifer (Weak), Boss Check: Samael, Boss Check: True Masakado, Boss Check: Masakado, 
 
 The following checks are exclusive with another and therefore missable:
-Boss Check: Michael
-The following checks are missable due to being DLC exclusive:
+Boss Check: Michael, Boss Check: Belial,
+Boss Check: Tehom, Boss Check: Mastema,
+Boss Check: Kudlak, Boss Check: Kresnik,
+Boss Check: Onyankopon, Boss Check: Anansi,
+Boss Check: Principality, Boss Check: Lilim,
+Boss Check: Apsaras, Boss Check: Leanan Sidhe,
+Boss Check: Futsunushi, Boss Check: Adramalech,
+Boss Check: Dionysus, Boss Check: Black Frost,
 
+The following checks are missable due to being DLC exclusive:
+Boss Check: Konohana Sakuya, Sakura Cinders of the East (Mission),
+Boss Check: Dagda, Holy Will of Profane Dissent (Mission)
 
 ### AllowedCanons 
-Which canon the check is only available in. Some check may be only obtainable in one canon, while others look like they are only in canon but have a corresponding check in the other.
+Which canon the check is only available in. Some check may be only obtainable in one canon, while others look like they are only in canon but have a corresponding check in the other. Checks tied to an area like chests and vending machines also do not count as canon exclusives even though they are by technicality.
 For example if a key item is placed into a chest in Creation exclusive area, it is also placed into a chest in the corresponding Vengeance exclusive area.
-Here is a complete list of checks that are canon exclusive
 
+These checks are Creation exclusive:
+Hellfire Highway (Mission), The Search for Oyamatsumi (Mission), One Mokoi's Trash (Mission), The Path to Myojin Forest (Mission), Glitter in Ginza (Mission), He of a Hundred Hands (Mission), The Egyptian's Fate (Mission), The Succession of Ra (Mission), The Falcon#s Head (Mission), Black Frost Strikes Back (Mission), A Sobering Standoff (Mission), Defeat the Demon King's Armies (Mission), The One I (Still) Love (Mission), Trial of the Seven Star (Mission), Netherworld Relay Racing (Mission), Will of the Samurai (Mission), Keeper of the North/South/East/West (Mission), Mitama Drops for Chiyoda, Boss Check: Yakumo (CoC), Boss Check: Okuninushi, Boss Check: Surt, Boss Check: Ishtar, Boss Check: Dionysus, Boss Check: Black Frost, Boss Check: Atavaka, Miyuki Street Abscess, 
+Yurakucho Abscess, Nihonbashi Abscess, Kanda Abscess, Sotokanda Abscess, Akihabara Abscess, Otemachi Abscess, Koumokuten (Punishing Foe), Horus (Punishing Foe), Boss Check: Chernobog, Boss Check: Abdiel (Summit), Boss Check: Arioch, Boss Check True Masakado, Boss Check: Masakado, Boss Check: Anzu (Jozoji Temple), Lahmu (Jozoji Temple), Boss Check: Loup-garou, Boss Check: Vasuki, Boss Check: Lahmu (CoC Phase 1), Boss Check: Lahmu (CoC Phase 2), Boss Check: Zeus (CoC), Boss Check: Odin, Zouchouten (Keeper of the South), Koumokuten (Keeper of the West), Jikokuten (Keeper of the East), Bishamonten (Keeper of the North), Khonsu (The Egyptians' Fate)
+
+These checks are Vengeance exclusive:
+Investigate the Anomalies in Tokyo (Mission), Investigate the Salt Incidents (Mission), Rescue Miyazu Atsuta (Mission), Investigate Jozoji Temple (Mission), Qadistu Showdown (Mission), Guide to the Lost (Mission), Supply Run (Mission), Heart of Garnet (Mission), A Self of my Own (Mission), Rite of Resurrection (Mission), Special Training: Army of Chaos (Mission), The Hunter in White (Mission), The Vampire in Black (Mission), As God Wills (Mission), A Star is Born (Mission), Alice's Wonderland (Mission), The Serpent King (Mission), The Great Adversary (Mission), The Heartbroken (Mission), Devotion to Order (Mission), Shinjuku Jewel Hunt (Mission), The Disgraced Bird God (Mission), Part-Time Gasser (Mission), Heroes of Heaven and Earth (Mission), Gof of Old; Devourer of Kin (Mission), Government Building (Qadistu Talisman), Government Building (Qadistu Periapt), Story Tsukuyomi Fusion (Tsukuyomi Talisman), Story Gift from Dazai (Bead), Mitama Drops for Shinjuku, Boss Check: Samael, Boss Check: Satan, Boss Check: Tiamat, Boss Check: Tehom, Boss Check: Mastema, Boss Check: Glasya-Labolas, Naamah (1), Boss Check: Abdiel (Shakan), Boss Check: Dominion, Boss Check: Naamah (2), Boss Check: Lahmu (CoV), Boss Check: Eisheth, Boss Check: Yuzuru, Boss Check: Vouivere, Boss Check: Khonsu (Rescue Miyazu Atsuta), Boss Check: Yakumo (CoV), Boss Check: Agrat, Boss Check: Lilith, Boss Check: Zhen (3/4/5x), Boss Check: Kudlak, Boss Check: Kresnik, Boss Check: Yamata-no-Orochi, Boss-Check: Power(1/2/3/4x), Boss Check: Gogmagog (Punishing Foe), Gurulu (Punishing Foe), Mara (Punishing Foe), Boss Check: Isis, Boss Check: Agrat (Illusion), Shinjuku Gyoen Abscess, Sendagaya Abscess, Yoyogi Abscess, Yotsuya Abscess, Shinjuku 3rd Block Abscess, Kabukicho Abscess, West Shinjuku 2nd Block Abscess, Boss Check: Zeus and Odin, Boss Check: Beelzebub, Boss Check: Saturnus, Boss Check: Abdiel and Dazai
