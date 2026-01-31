@@ -53,6 +53,54 @@ Welcome to the smtVV-rando wiki, where you can find in depth information about c
 * Jaki + Megami => Qadistu
 * Wilder + Femme => Qadistu
 * Tyrant + Lady => Qadistu
+### These combinations are added if guests are swapped with demons
+* Genma + Jaki => Human
+* Haunt + Holy => Human
+* Chaos + Fairy => Human
+* Panagia + Qadistu => Human
+* Foul + Herald => Human
+* Kunitsu + Human => Panagia
+* Qadistu + Human => Panagia
+* Megami + Human => Panagia
+* Holy + Snake => Panagia
+* Fiend + Human => Chaos
+* Devil + Human => Chaos
+* Devil + Fury => Chaos
+* Human + Deity => Divine
+* Human + Kishin => Divine
+* Human + Holy => Divine
+* Human + Herald => Divine
+* Human + Avatar => Divine
+* Human + Jirae => Yoma
+* Human + Avian => Yoma
+* Human + Enigma => Yoma
+* Human + Fallen => Vile
+* Human + Snake => Vile
+* Human + Brute => Vile
+* Human + Wargod => Vile
+* Human + Raptor => Vile
+* Panagia + Megami => Deity
+* Panagia + Lady => Deity
+* Panagia + Kunitsu => Deity
+* Panagia + Genma => Deity
+* Panagia + Human => Deity
+* Panagia + Night => Femme
+* Panagia + Herald => Femme
+* Panagia + Drake => Femme
+* Panagia + UMA => Kunitsu
+* Panagia + Yoma => Kunitsu
+### These are addded when the Demi-fiend is also swapped
+* Chaos + Fury => Fiend
+* Chaos + Kishin => Fiend
+* Chaos + Wargod => Fiend
+* Chaos + Devil => Fiend
+* Chaos + Lady => Fairy
+* Chaos + Night => Fairy
+* Chaos + Femme => Fairy
+* Chaos + Panagia => Fairy
+* Chaos + Herald => Fallen
+* Chaos + Divine => Fallen
+
 
 
 
