@@ -131,6 +131,8 @@ Elements: 1x Elec, 2x Force, 2x Almighty
 * Karnak -> Megidola
 * Debilitate -> Luster Candy
 * Diarama -> Diamrita
+### Add Impaler's Revenge if possible
+Adds the passive skill Impaler's Revenge to all bosses that have at least one empty skill slot.
 
 ## Additional Passives on Bosses
 This fills up all empty skill slots of bosses with additional passive skills. 
