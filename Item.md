@@ -2,17 +2,17 @@
 ### Item Pools
 * Treasures (Chests)
 * Miman Rewards
-Only the first item of each reward set is listed. Scaling is set to when the amount of miman can first be collected.
+> Only the first item of each reward set is listed. Scaling is set to when the amount of miman can first be collected.
 * Mission Rewards (Quests)
-Randomizes the rewards of quests, including additional rewards not normally listed in the quest menu. Scaling depends on when quest first becomes available. 
+> Randomizes the rewards of quests, including additional rewards not normally listed in the quest menu. Scaling depends on when quest first becomes available. 
 * NPC/Story Gifts
-Includes items given by an NPC or during the story but not directly related to a Mission.
+> Includes items given by an NPC or during the story but not directly related to a Mission.
 * Vending Machines
-Randomized per Vending Machine Type so multiple Vending Machines may result in the same items.
+> Randomized per Vending Machine Type so multiple Vending Machines may result in the same items.
 * Basic Enemy Drops
-Normal enemies are guaranteed to be able to drop their essence and drops required for quests are kept the same or assigned to the replacement.
+> Normal enemies are guaranteed to be able to drop their essence and drops required for quests are kept the same or assigned to the replacement.
 * Boss Drops
-Quest drops of bosses are dropped by their replacements and Bosses that drop nothing will continue to drop nothing.
+> Quest drops of bosses are dropped by their replacements and Bosses that drop nothing will continue to drop nothing.
 ###
 Pools can either be kept vanilla, be randomized independently from each other, or be mixed together with the other pools.
 
@@ -64,15 +64,15 @@ The standard value is 5 for a total of 200. However you also choose the followin
 # Item Placement Logic
 For people interested in the logic for item placement here are some notes.
 ## Checks
-A Check is everything that contains an item. Some checks like miman rewards can contain multiple items, while others like drops are treated seperately. Checks have different types and store their area.
+> A Check is everything that contains an item. Some checks like miman rewards can contain multiple items, while others like drops are treated seperately. Checks have different types and store their area.
 Checks also have several flags, the following are the most relevant.
 * Repeatable
-If you can redo the check. Affected by the "Allow item in Repeatable Check" setting.
+> If you can redo the check. Affected by the "Allow item in Repeatable Check" setting.
 True for all basic enemy drops and vending machine items.
 Additionally the following checks are counted as such:
 Koropokkur Jump (Gift), Iced Out (Mission), Lighting the Way (Mission), Stones of Malice (Mission), The Sleeping Sands (Mission), A Princess in a Pickle (Mission), An Incentive for Incense (Mission), A Need for Nectar (Mission)
 * Missable
-If you can completely miss the check, either due it being only available temporarily or being exclusive with another check. These checks cannot contain an important item.
+> If you can completely miss the check, either due it being only available temporarily or being exclusive with another check. These checks cannot contain an important item.
 The following checks are missable:
 Chest 29 (The very first Chest), Prince of Her Dreams (Mission), Supply Run (Mission), In Pursuite of Knowledge (Mission), Infiltrate the Demon Feast (Mission), Unlock Lucifer (Devil Talisman) (Gift), 100% Compendium (Twinned Throne Periapt), Vending Machine Type 50 (Located in the very beginning of Minato), Boss Check: Bishamonten (Punishing Foe), 
 
