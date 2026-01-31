@@ -5,7 +5,7 @@
 * Mission Rewards (Quests)
 * NPC/Story Gifts (Includes items given by an NPC or during the story but not directly related to a Mission)
 * Vending Machines 
-** Randomized per Vending Machine Type so multiple Vending Machines may result in the same items.
+> Randomized per Vending Machine Type so multiple Vending Machines may result in the same items.
 * Basic Enemy Drops
 * Boss Drops
 
