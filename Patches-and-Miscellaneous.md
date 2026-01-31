@@ -5,7 +5,7 @@ If the wrong demon uses a unique skill, the game will hang until the skip animat
 This buffs the first guest version of Yuzuru to level 99 to make the Glasya-Labolas check easier to defeat. Also effects the guest Yuzuru for the Khonsu check in CoV, but not the one for the Shohei Yakumo + Nuwa check.
 ## Unlock all fusions from the start
 Unlock all fusions from the start, by removing the requirement for fusion flags. In CoC the True Neutral Ending still requires having beat the quest lines for Shiva, Khonsu Ra and Fionn MacCumhaill at least one time (in case for New Game+), since the flag is used to determine TNE access even if the fusion is available without the flag.
-## Remove non-essential cutscenes (Up to end of first Da'at)
+## Remove non-essential cutscenes (Up to school invasion)
 A non-essential cutscene is defined as cutscene that does not impact gameplay in any shape or form such as giving an item, resolving a quest or changing guests or navigators.
 A list of the currently skipped events:
 * After name input, it is not required to talk to the three groups of students
@@ -15,6 +15,7 @@ A list of the currently skipped events:
 * In CoC: the Yuzuru event at the train is skipped
 * Amanozako talking about the demon of the tower is skipped
 * Meeting Goko is skipped
+* After Returning to Tokyo all scenes in the school are skipped, allowing you to head straight to the dorm roof. This way Miyazu's quest can be completed if chosen.
 ## Remove Tutorials
 Removes tutorial events from the game. The following events count as an tutorial:
 * Various events between after the Daemon fight and including the first treasure
